@@ -33,14 +33,14 @@ Klusterkit requires superuser/root privileges for use. This is to secure the clu
 * `cctl-state.yaml (/etc/)` : Stores all of the cluster & machine metadata including ca certs, tokens, configuration and current state. This is created when the first create command is executed (`cctl create credential` / `cctl create cluster`)
 * `admin.conf (/etc/kubernetes/)` : Created when a machine is added to the cluster (`cctl create machine`). This file contains the admin kubeconfig which is required to interact with the K8s API. An admin service token is used by this kubeconfig file.
 
-Directories:
+**Directories**
 * `/var/cache/cctl/*`  : Contains versioned cctl binaries
 * `/var/cache/nodeadm/*` : Contains versioned dependencies required by nodeadm (docker images & binaries - cni, kubelet, kubectl and others)
 * `/var/cache/etcdadm/*` : Contains versioned dependencies required by `etcdeadm` (etcd, etcdctl binaries)
 * `/var/cache/ssh-provider/*` : Contains `etcdadm` and `nodadm` versioned binaries
 These directories should contain versioned binaries of the specific Klusterkit tools as well as any docker image required by the toolkit for bootstrapping kubernetes on a machine.
 
-Supporting files & directories
+**Supporting files & directories**
 * `/etc/etcd` : Stores etcd related files. Contains .env files with environment variables that are required by etcd or etcdctl. etcd related certs is placed within the pki directory.
 * `/etc/kubernetes` : Kubernetes specific files (certs), configuration et.al.
 * `/etc/nodeadm.yaml` : Configuration file written by the cctl tool for consumption by `nodeadm` binary when bringing up kubernetes control plane on a machine (result of `cctl create machine`)
