@@ -7,6 +7,6 @@
 | Cluster CRUD |
 | Upgrade |
 | Etcd backup and recovery |
-| Security |
+| [Security](https://github.com/platform9/cctl/wiki/Security) |
 | Troubleshooting |
 | Known issues & limitation |
